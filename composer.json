@@ -1,0 +1,50 @@
+{
+    "name": "safari/safari-pricing-system",
+    "description": "Safari Package Pricing System for Tanzanian Tour Operators",
+    "type": "project",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Safari Pricing Team",
+            "email": "dev@safari-pricing.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Config\\": "config/",
+            "Controllers\\": "controllers/",
+            "Models\\": "models/",
+            "Services\\": "services/",
+            "Includes\\": "includes/",
+             "Auth\\": "auth/",
+             "Core\\": "core/"
+             
+
+        }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@create-dirs",
+            "@set-permissions"
+        ],
+        "create-dirs": [
+            "mkdir -p logs",
+            "mkdir -p cache"
+        ],
+        "set-permissions": [
+            "chmod 755 logs",
+            "chmod 755 cache",
+            "chmod 644 .htaccess"
+        ]
+    },
+    "config": {
+        "platform-check": false
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

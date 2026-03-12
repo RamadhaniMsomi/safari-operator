@@ -1,0 +1,17 @@
+functional requirements
+
+the system should be able to identify number of people
+
+then if pax = 1 recommend the accommodations single rooms
+     if pax = even number recommend accommodations with double rooms
+     if pax = 1 & child recommend the accommodations with double rooms & tripple rooms
+     if pax = odd number recommend the accommodation of double rooms and single rooms 
+     if child => 1 recommend the accommodations with children rooms & rooms sharing with adults
+     if the pax > 1 & child=> 1 recommend accommodations with doulble rooms & tripple rooms 
+  because i want to solve the issue where by i want to make sure when an accommodation is selected the request should also include the room type used in the database there are doulble, single and tripple room.
+
+  logic is accommodation-> looks at the number of people -> recommends on the basis of number of people -> the recommended options should appear first on the list.
+
+  task to create a select input of room type on the accommodation modal where it will be chaning according to the number of people / children if present according to the conditions.
+
+  
